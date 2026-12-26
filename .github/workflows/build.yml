@@ -122,6 +122,7 @@ jobs:
           if [ -f LICENSE ]; then cp LICENSE Resources/licenses/Sixify-LICENSE.txt; else echo "::warning::no LICENSE in the repository"; fi
           if [ -f THIRD-PARTY-NOTICES.md ]; then cp THIRD-PARTY-NOTICES.md Resources/licenses/THIRD-PARTY-NOTICES.txt; else echo "::warning::no THIRD-PARTY-NOTICES.md in the repository"; fi
           cp vendor/mbedtls/LICENSE Resources/licenses/mbedtls-LICENSE.txt
+          cp LICENSES/*.txt Resources/licenses/
           ls -la Resources/licenses
 
       - name: Generate icons and launch images
